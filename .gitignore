@@ -1,0 +1,25 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated model
+*.joblib
+*.pkl
+
+# Secrets
+.env
+.env.*
+
+# Prefect local files
+.prefect/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
